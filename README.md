@@ -1,4 +1,4 @@
-<img align="left" src="https://i.ibb.co/3Gq5kQT/image-2026-10-25-163338943.png" alt="meow" width="48%"/> 
+<img align="center" src="https://i.ibb.co/3Gq5kQT/image-2026-10-25-163338943.png" alt="meow" width="48%"/> 
 <table>
   <tr>
     <td>
